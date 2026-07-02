@@ -1,0 +1,249 @@
+.app, .app * {
+    box-sizing: border-box;
+    text-align: left;
+    font-family: Inter, -apple-system, sans-serif;
+    color: #444444;
+}
+
+.app .hero {
+    background-color: #fbfbfb;
+    border-bottom: 1px solid #eeeeee;
+    padding: 40px 20px 60px 20px;
+    width: 100%;
+}
+
+.app .top {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: block;
+}
+
+.app .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.app .head h1 {
+    font-size: 32px;
+    font-weight: 500;
+    color: #444444;
+    margin: 0;
+}
+
+.app .btn {
+    background-color: #387ed1;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 24px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.app .find {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    height: 54px;
+    width: 100%;
+}
+
+.app .lens {
+    color: #999999;
+    font-size: 16px;
+    margin-right: 15px;
+}
+
+.app .find input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    color: #333333;
+    background: transparent;
+}
+
+.app .core {
+    display: flex;
+    max-width: 1100px;
+    margin: 50px auto 100px auto;
+    padding: 0 20px;
+    gap: 60px;
+}
+
+.app .main {
+    flex: 1.7;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.app .side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.app .box {
+    border: 1px solid #eef2f5;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.app .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    cursor: pointer;
+}
+
+.app .grp {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.app .pip {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    color: #387ed1;
+    flex-shrink: 0;
+}
+
+.app .blue {
+    border-color: #387ed1;
+}
+
+.app .spin {
+    transform: rotate(45deg);
+}
+
+.app .txt {
+    font-size: 16px;
+    color: #444444;
+}
+
+.app .arr {
+    color: #387ed1;
+    font-size: 11px;
+}
+
+.app .list {
+    padding: 0 24px 24px 76px;
+    border-top: 1px solid #eef2f5;
+    padding-top: 20px;
+}
+
+.app .list ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.app .list li {
+    margin-bottom: 20px;
+}
+
+.app .list li:last-child {
+    margin-bottom: 0;
+}
+
+.app .list a {
+    color: #387ed1;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.app .list a:hover {
+    text-decoration: underline;
+}
+
+
+.app .warn {
+    background-color: #fff7ed;
+    border-left: 4px solid #ff9800;
+    padding: 24px 20px;
+    border-radius: 0 4px 4px 0;
+}
+
+.app .warn ul {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.app .warn li::marker {
+    color: #387ed1;
+}
+
+.app .warn a {
+    color: #387ed1;
+    font-size: 15px;
+    text-decoration: none;
+    line-height: 1.4;
+}
+
+.app .menu {
+    border: 1px solid #eef2f5;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.app .menu h3 {
+    background-color: #fcfcfc;
+    border-bottom: 1px solid #f0f0f0;
+    margin: 0;
+    padding: 16px 24px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #444444;
+}
+
+.app .menu ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.app .menu li {
+    border-bottom: 1px solid #fcfcfc;
+    padding: 16px 24px;
+}
+
+.app .menu li:last-child {
+    border-bottom: none;
+}
+
+.app .menu a {
+    color: #387ed1;
+    text-decoration: none;
+    font-size: 15px;
+    display: block;
+}
+
+.app .warn a:hover, .app .menu a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .app .core {
+        flex-direction: column;
+    }
+}

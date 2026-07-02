@@ -1,0 +1,21 @@
+.believe{
+    justify-content: center;
+    text-align: center;
+    padding: 50px;
+    font-size: 23px;
+    padding-top: 80px;
+}
+.believe p{
+    padding-top: 10px;
+}
+.think{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 18px;
+    gap: 60px;
+    padding: 50px;
+}
+.think p{
+    line-height: 25px;
+}

@@ -1,0 +1,11 @@
+h1{
+    display: inline;
+}
+span{
+    border-radius: 50px;
+    border-width: 10px;
+    background-color: #c0c059;
+}
+div{
+    display: inline;
+}
